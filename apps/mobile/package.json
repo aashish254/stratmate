@@ -78,7 +78,7 @@
     "react-native-maps": "1.20.1",
     "react-native-purchases": "^9.6.0",
     "react-native-purchases-ui": "^9.6.0",
-    "react-native-reanimated": "4.1.1",
+    "react-native-reanimated": "4.8.1",
     "react-native-reanimated-carousel": "4.0.2",
     "react-native-safe-area-context": "5.6.0",
     "react-native-screen-transitions": "^3.2.1",
